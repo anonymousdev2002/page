@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>About Us | Chai Culture</title>
+<style>
+  body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.85)),
+                url("https://images.pexels.com/photos/15347182/pexels-photo-15347182.jpeg") center/cover no-repeat;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+  }
+
+  .about-box {
+    background: rgba(0,0,0,0.75);
+    padding: 40px;
+    border-radius: 18px;
+    width: 95vw;        /* Take most of screen */
+    max-width: 480px;  /* Desktop limit */
+    min-width: 320px;  /* Never shrink too much */
+    box-shadow: 0 0 25px rgba(0,180,120,0.4);
+    text-align: center;
+  }
+
+  .about-box h2 {
+    margin-bottom: 10px;
+    font-size: 28px;
+    letter-spacing: 1px;
+  }
+
+  .about-box p {
+    font-size: 15px;
+    opacity: 0.85;
+    line-height: 1.7;
+    margin-bottom: 15px;
+  }
+
+  .highlight {
+    color: #2bd19a;
+    font-weight: 600;
+  }
+
+  @media (max-width: 480px) {
+    .about-box {
+      padding: 28px;
+    }
+    .about-box h2 {
+      font-size: 24px;
+    }
+    .about-box p {
+      font-size: 14px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="about-box">
+  <h2>About Chai Culture</h2>
+
+  <p>
+    At <span class="highlight">Chai Culture</span>, we believe tea is not just a drink — it is a tradition, a feeling, and a way of life.
+    Rooted in Indian heritage, our blends are crafted to bring the warmth of home and the elegance of royalty into every cup.
+  </p>
+
+  <p>
+    From hand-picked leaves to perfectly balanced spices, we focus on quality, authenticity, and taste.
+    Each brew tells a story of culture, comfort, and connection.
+  </p>
+
+  <p>
+    Whether it’s a morning energy boost or an evening moment of peace, Chai Culture is your companion in every sip.
+  </p>
+</div>
+
+</body>
+</html>
