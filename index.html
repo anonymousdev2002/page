@@ -17,45 +17,45 @@
   }
 
   .about-box {
-    background: rgba(0,0,0,0.75);
-    padding: 40px;
-    border-radius: 18px;
-    width: 95vw;        /* Take most of screen */
-    max-width: 480px;  /* Desktop limit */
-    min-width: 320px;  /* Never shrink too much */
-    box-shadow: 0 0 25px rgba(0,180,120,0.4);
-    text-align: center;
-  }
+  background: rgba(0,0,0,0.75);
+  padding: 45px;
+  border-radius: 18px;
+  width: 92vw;          /* almost full screen on mobile */
+  max-width: 520px;    /* desktop size */
+  box-shadow: 0 0 25px rgba(0,180,120,0.4);
+  text-align: center;
+}
 
-  .about-box h2 {
-    margin-bottom: 10px;
-    font-size: 28px;
-    letter-spacing: 1px;
-  }
+.about-box h2 {
+  margin-bottom: 12px;
+  font-size: 30px;
+  letter-spacing: 1px;
+}
 
-  .about-box p {
-    font-size: 15px;
-    opacity: 0.85;
-    line-height: 1.7;
-    margin-bottom: 15px;
-  }
-
+.about-box p {
+  font-size: 16px;
+  opacity: 0.9;
+  line-height: 1.8;
+  margin-bottom: 18px;
+}
   .highlight {
     color: #2bd19a;
     font-weight: 600;
   }
-
-  @media (max-width: 480px) {
-    .about-box {
-      padding: 28px;
-    }
-    .about-box h2 {
-      font-size: 24px;
-    }
-    .about-box p {
-      font-size: 14px;
-    }
+  @media (max-width: 600px) {
+  .about-box {
+    padding: 32px;
+    width: 95vw;       /* fill mobile screen */
   }
+
+  .about-box h2 {
+    font-size: 26px;
+  }
+
+  .about-box p {
+    font-size: 15px;   /* readable on phones */
+  }
+}
 </style>
 </head>
 <body>
